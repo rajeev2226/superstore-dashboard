@@ -33,7 +33,8 @@ if fl is not None:
 
 else:
     # Default file (make sure this file exists in same directory as app.py)
-    df = pd.read_excel("Superstore.xls")
+    # df = pd.read_excel("Superstore.xls")
+    df = pd.read_excel("Superstore.xlsx")
 
 # Convert Order Date column
 df["Order Date"] = pd.to_datetime(df["Order Date"])
